@@ -11,6 +11,13 @@ CLI roofline profiler, LLVM AIR static analyzer, and occupancy debugger for Appl
 brew install arjunrawal1/tap/agxprof
 ```
 
+### [`swift-doctor`](https://github.com/arjunrawal1/swift-doctor)
+Local, offline-by-default 6-pillar health diagnostic CLI for Swift and Xcode.
+
+```bash
+brew install arjunrawal1/tap/swift-doctor
+```
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
